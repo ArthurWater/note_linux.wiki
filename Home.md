@@ -1,6 +1,6 @@
 Welcome to the note_linux wiki!
 
-## deb
+## [deb](https://github.com/ArthurWater/note_linux/wiki/deb)
 
 ## ros
 
